@@ -1,0 +1,6 @@
+.DS_Store
+data
+assets
+repos
+__pycache__
+.github_api_cache
